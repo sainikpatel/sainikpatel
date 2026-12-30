@@ -1,4 +1,4 @@
-# Hi, I'm Sainik 👋
+# Hi, I'm Sainik 
 
 I'm a Computer Science student focused on **backend development, AI-powered applications, and software engineering**.
 
